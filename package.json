@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "date-fns": "^4.4.0",
-    "firebase": "^12.17.1",
+    "firebase": "^12.18.0",
     "firebase-admin": "^14.2.0",
     "googleapis": "^174.0.1",
     "leaflet": "^1.9.4",
